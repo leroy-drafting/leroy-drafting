@@ -10,16 +10,17 @@ The family comes in seven weights, from fine lines for a drawing’s annotations
 
 Each weight is a standalone TrueType font. Install just the ones you need or all seven.
 
-| Weight | Style | Upright | Oblique |
-| ---: | --- | --- | --- |
-| 300–900 | Variable | [Variable](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting.ttf) | Included |
-| 300 | Light | [Light](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Light.ttf) | [Light Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-LightOblique.ttf) |
-| 400 | Regular | [Regular](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Regular.ttf) | [Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Oblique.ttf) |
-| 500 | Medium | [Medium](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Medium.ttf) | [Medium Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-MediumOblique.ttf) |
-| 600 | SemiBold | [SemiBold](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-SemiBold.ttf) | [SemiBold Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-SemiBoldOblique.ttf) |
-| 700 | Bold | [Bold](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Bold.ttf) | [Bold Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-BoldOblique.ttf) |
-| 800 | ExtraBold | [ExtraBold](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-ExtraBold.ttf) | [ExtraBold Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-ExtraBoldOblique.ttf) |
-| 900 | Black | [Black](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Black.ttf) | [Black Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-BlackOblique.ttf) |
+| Weight | Style | Download |
+| :---: | :--- | :---: |
+| 300–900 | Variable | [Variable](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting.ttf) |
+| 300 | Light | [Upright](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Light.ttf) · [Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-LightOblique.ttf) |
+| 400 | Regular | [Upright](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Regular.ttf) · [Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Oblique.ttf) |
+| 500 | Medium | [Upright](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Medium.ttf) · [Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-MediumOblique.ttf) |
+| 600 | SemiBold | [Upright](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-SemiBold.ttf) · [Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-SemiBoldOblique.ttf) |
+| 700 | Bold | [Upright](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Bold.ttf) · [Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-BoldOblique.ttf) |
+| 800 | ExtraBold | [Upright](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-ExtraBold.ttf) · [Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-ExtraBoldOblique.ttf) |
+| 900 | Black | [Upright](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Black.ttf) · [Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-BlackOblique.ttf) |
+
 ## Typesetting notes
 
 Each weight includes 249 Unicode characters, with accented Latin letters, punctuation, and symbols for dimensions, tolerances, and angles.
