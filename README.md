@@ -12,6 +12,7 @@ Each weight is a standalone TrueType font. Install just the ones you need or all
 
 | Weight | Style | Font |
 | ---: | --- | --- |
+| 300–900 | Variable | [LeroyDrafting.ttf](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting.ttf) |
 | 300 | Light | [LeroyDrafting-Light.ttf](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Light.ttf) |
 | 400 | Regular | [LeroyDrafting-Regular.ttf](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Regular.ttf) |
 | 500 | Medium | [LeroyDrafting-Medium.ttf](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Medium.ttf) |
