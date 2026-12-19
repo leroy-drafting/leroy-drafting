@@ -10,17 +10,16 @@ The family comes in seven weights, from fine lines for a drawing’s annotations
 
 Each weight is a standalone TrueType font. Install just the ones you need or all seven.
 
-| Weight | Style | Font |
-| ---: | --- | --- |
-| 300–900 | Variable | [LeroyDrafting.ttf](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting.ttf) |
-| 300 | Light | [LeroyDrafting-Light.ttf](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Light.ttf) |
-| 400 | Regular | [LeroyDrafting-Regular.ttf](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Regular.ttf) |
-| 500 | Medium | [LeroyDrafting-Medium.ttf](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Medium.ttf) |
-| 600 | SemiBold | [LeroyDrafting-SemiBold.ttf](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-SemiBold.ttf) |
-| 700 | Bold | [LeroyDrafting-Bold.ttf](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Bold.ttf) |
-| 800 | ExtraBold | [LeroyDrafting-ExtraBold.ttf](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-ExtraBold.ttf) |
-| 900 | Black | [LeroyDrafting-Black.ttf](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Black.ttf) |
-
+| Weight | Style | Upright | Oblique |
+| ---: | --- | --- | --- |
+| 300–900 | Variable | [Variable](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting.ttf) | Included |
+| 300 | Light | [Light](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Light.ttf) | [Light Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-LightOblique.ttf) |
+| 400 | Regular | [Regular](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Regular.ttf) | [Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Oblique.ttf) |
+| 500 | Medium | [Medium](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Medium.ttf) | [Medium Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-MediumOblique.ttf) |
+| 600 | SemiBold | [SemiBold](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-SemiBold.ttf) | [SemiBold Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-SemiBoldOblique.ttf) |
+| 700 | Bold | [Bold](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Bold.ttf) | [Bold Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-BoldOblique.ttf) |
+| 800 | ExtraBold | [ExtraBold](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-ExtraBold.ttf) | [ExtraBold Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-ExtraBoldOblique.ttf) |
+| 900 | Black | [Black](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-Black.ttf) | [Black Oblique](https://github.com/leroy-drafting/leroy-drafting/raw/refs/heads/main/LeroyDrafting-BlackOblique.ttf) |
 ## Typesetting notes
 
 Each weight includes 249 Unicode characters, with accented Latin letters, punctuation, and symbols for dimensions, tolerances, and angles.
